@@ -72,6 +72,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3D capture and AI video generation
 - **[Pika Labs](https://www.pika.art/)** - AI video generation from text
 - **[Descript](https://www.descript.com/)** - AI-powered video editing
+- **[videos.social](https://videos.social/?utm_source=erikthought-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** - Editable faceless video from blogs, PDFs, and prompts
 
 ### Code Generation
 - **[v0](https://v0.dev/)** - Generate UI components with AI
@@ -161,6 +162,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3D捕获和AI视频生成
 - **[Pika Labs](https://www.pika.art/)** - 从文本生成AI视频
 - **[Descript](https://www.descript.com/)** - AI驱动的视频编辑
+- **[videos.social](https://videos.social/?utm_source=erikthought-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** - 把博客、PDF 和提示词变成可编辑的无脸视频
 
 ### 代码生成
 - **[v0](https://v0.dev/)** - 使用AI生成UI组件
@@ -250,6 +252,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3Dキャプチャと AI動画生成
 - **[Pika Labs](https://www.pika.art/)** - テキストからAI動画生成
 - **[Descript](https://www.descript.com/)** - AI駆動動画編集
+- **[videos.social](https://videos.social/?utm_source=erikthought-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** - ブログ、PDF、プロンプトから編集可能なフェイレス動画
 
 ### コード生成
 - **[v0](https://v0.dev/)** - AIでUIコンポーネントを生成
@@ -339,6 +342,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3D捕獲和AI影片生成
 - **[Pika Labs](https://www.pika.art/)** - 從文字生成AI影片
 - **[Descript](https://www.descript.com/)** - AI驅動的影片編輯
+- **[videos.social](https://videos.social/?utm_source=erikthought-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** - 把部落格、PDF 和提示詞變成可編輯的無臉影片
 
 ### 程式碼生成
 - **[v0](https://v0.dev/)** - 使用AI生成UI元件
