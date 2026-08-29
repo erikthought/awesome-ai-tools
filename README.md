@@ -43,6 +43,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Codeium](https://codeium.com/)** - Free AI-powered code acceleration
 - **[Replit AI](https://replit.com/ai)** - AI-powered collaborative coding
 - **[AWS CodeWhisperer](https://aws.amazon.com/codewhisperer/)** - AI coding companion
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Natural-language regression testing for web, Android, and iOS
 
 ### SEO & Analytics
 - **[SEMrush](https://www.semrush.com/)** - AI-powered SEO and marketing toolkit
@@ -132,6 +133,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Codeium](https://codeium.com/)** - 免费AI代码加速
 - **[Replit AI](https://replit.com/ai)** - AI驱动的协作编码
 - **[AWS CodeWhisperer](https://aws.amazon.com/codewhisperer/)** - AI编码伙伴
+- **[Agent QA](https://github.com/vostride/agent-qa)** - 面向 Web、Android 和 iOS 的自然语言回归测试工具
 
 ### SEO与分析
 - **[SEMrush](https://www.semrush.com/)** - AI驱动的SEO和营销工具包
@@ -221,6 +223,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Codeium](https://codeium.com/)** - 無料AI駆動コード加速
 - **[Replit AI](https://replit.com/ai)** - AI駆動協調コーディング
 - **[AWS CodeWhisperer](https://aws.amazon.com/codewhisperer/)** - AIコーディングコンパニオン
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Web、Android、iOS 向けの自然言語回帰テストツール
 
 ### SEO・分析
 - **[SEMrush](https://www.semrush.com/)** - AI駆動SEOとマーケティングツールキット
@@ -310,6 +313,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Codeium](https://codeium.com/)** - 免費AI程式碼加速
 - **[Replit AI](https://replit.com/ai)** - AI驅動的協作編程
 - **[AWS CodeWhisperer](https://aws.amazon.com/codewhisperer/)** - AI編程夥伴
+- **[Agent QA](https://github.com/vostride/agent-qa)** - 面向 Web、Android 和 iOS 的自然語言迴歸測試工具
 
 ### SEO與分析
 - **[SEMrush](https://www.semrush.com/)** - AI驅動的SEO和行銷工具包
