@@ -86,6 +86,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Notion AI](https://www.notion.so/product/ai)** - AI-powered workspace
 - **[Lex](https://lex.page/)** - AI-powered writing tool
 - **[HyperWrite](https://www.hyperwriteai.com/)** - AI writing assistant
+- **[Sofia](https://www.sofia-post.com/en)** - Draft social captions from photos and schedule approved posts via WhatsApp
 
 ### Project Management
 - **[ClickUp](https://clickup.com/)** - Project management with AI features
@@ -175,6 +176,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Notion AI](https://www.notion.so/product/ai)** - AI驱动的写作空间
 - **[Lex](https://lex.page/)** - AI驱动的写作工具
 - **[HyperWrite](https://www.hyperwriteai.com/)** - AI写作助手
+- **[Sofia](https://www.sofia-post.com/en)** - 根据照片撰写社交媒体文案，并通过 WhatsApp 定时发布已确认的帖子
 
 ### 项目管理
 - **[ClickUp](https://clickup.com/)** - 具有AI功能的项目管理
@@ -264,6 +266,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Notion AI](https://www.notion.so/product/ai)** - AI駆動ワークスペース
 - **[Lex](https://lex.page/)** - AI駆動ライティングツール
 - **[HyperWrite](https://www.hyperwriteai.com/)** - AIライティングアシスタント
+- **[Sofia](https://www.sofia-post.com/en)** - 写真からSNSの投稿文を作成し、WhatsAppで承認済みの投稿を予約
 
 ### プロジェクト管理
 - **[ClickUp](https://clickup.com/)** - AI機能付きプロジェクト管理
@@ -353,6 +356,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Notion AI](https://www.notion.so/product/ai)** - AI驅動的工作空間
 - **[Lex](https://lex.page/)** - AI驅動的寫作工具
 - **[HyperWrite](https://www.hyperwriteai.com/)** - AI寫作助手
+- **[Sofia](https://www.sofia-post.com/en)** - 根據照片撰寫社群貼文，並透過 WhatsApp 排程發佈已確認的貼文
 
 ### 專案管理
 - **[ClickUp](https://clickup.com/)** - 具有AI功能的專案管理
