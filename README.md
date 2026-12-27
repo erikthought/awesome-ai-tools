@@ -72,6 +72,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3D capture and AI video generation
 - **[Pika Labs](https://www.pika.art/)** - AI video generation from text
 - **[Descript](https://www.descript.com/)** - AI-powered video editing
+- **[LobbyClip](https://www.lobbyclip.com/)** - Short Hotel Lobby-style AI duo videos from two photos of friends, couples or pets
 
 ### Code Generation
 - **[v0](https://v0.dev/)** - Generate UI components with AI
@@ -161,6 +162,7 @@ A curated list of the most popular AI tools for Webflow agencies, web developers
 - **[Luma AI](https://lumalabs.ai/)** - 3D捕获和AI视频生成
 - **[Pika Labs](https://www.pika.art/)** - 从文本生成AI视频
 - **[Descript](https://www.descript.com/)** - AI驱动的视频编辑
+- **[LobbyClip](https://www.lobbyclip.com/)** - 将朋友、情侣或宠物的两张照片制作成 Hotel Lobby 风格 AI 双人短片
 
 ### 代码生成
 - **[v0](https://v0.dev/)** - 使用AI生成UI组件
